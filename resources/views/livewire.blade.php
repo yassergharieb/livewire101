@@ -5,8 +5,15 @@
 </head>
 <body>
 
-<livewire:hello-world />
 
+<aside>
+<div>
+
+
+
+</div>
+
+</aside>
 @livewireScripts
 </body>
 </html>

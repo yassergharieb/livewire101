@@ -6,4 +6,5 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/livewire', fn() =>  view('livewire') );
+Route::get('/livewire', \App\Livewire\HelloWorld::class );
+Route::get('/student', \App\Livewire\StudentForm::class );
